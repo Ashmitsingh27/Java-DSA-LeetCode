@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "hash-table",
+    "name": "Hash Table",
+    "tagId": "6"
+  },
+  "updatedAt": "2026-12-30T16:33:25.117Z",
+  "problems": [
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "LeetCode/0217-contains-duplicate/",
+      "readmePath": "LeetCode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "LeetCode/0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "f98702d2267a2fb5c11c001401c82e500f35dc95",
+          "lastSyncedAt": "2026-12-30T16:33:25.117Z"
+        }
+      ]
+    }
+  ]
+}
