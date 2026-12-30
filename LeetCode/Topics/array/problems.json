@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:49:41.404Z",
+  "updatedAt": "2026-12-30T16:49:48.508Z",
   "problems": [
     {
       "frontendId": "53",
@@ -23,7 +23,7 @@
           "filename": "0053-maximum-subarray.java",
           "path": "LeetCode/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "f4f52bb236db41cde36103e7f402609e3a1a5e61",
-          "lastSyncedAt": "2026-12-30T16:24:25.939Z"
+          "lastSyncedAt": "2026-12-30T16:49:48.508Z"
         }
       ]
     },
