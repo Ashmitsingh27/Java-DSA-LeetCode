@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:24:25.939Z",
+  "updatedAt": "2026-12-30T16:24:42.821Z",
   "problems": [
     {
       "frontendId": "53",
@@ -24,6 +24,26 @@
           "path": "LeetCode/0053-maximum-subarray/0053-maximum-subarray.java",
           "sha": "f4f52bb236db41cde36103e7f402609e3a1a5e61",
           "lastSyncedAt": "2026-12-30T16:24:25.939Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "135",
+      "title": "Candy",
+      "slug": "candy",
+      "problemName": "0135-candy",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/candy/",
+      "folderPath": "LeetCode/0135-candy/",
+      "readmePath": "LeetCode/0135-candy/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0135-candy.java",
+          "path": "LeetCode/0135-candy/0135-candy.java",
+          "sha": "4a11e3350dc133e6f112bbb53fe09f65706a5c99",
+          "lastSyncedAt": "2026-12-30T16:24:42.821Z"
         }
       ]
     }
