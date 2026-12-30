@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-30T16:24:42.821Z",
+  "updatedAt": "2026-12-30T16:33:25.117Z",
   "problems": [
     {
       "frontendId": "53",
@@ -44,6 +44,26 @@
           "path": "LeetCode/0135-candy/0135-candy.java",
           "sha": "4a11e3350dc133e6f112bbb53fe09f65706a5c99",
           "lastSyncedAt": "2026-12-30T16:24:42.821Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "LeetCode/0217-contains-duplicate/",
+      "readmePath": "LeetCode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0217-contains-duplicate.java",
+          "path": "LeetCode/0217-contains-duplicate/0217-contains-duplicate.java",
+          "sha": "f98702d2267a2fb5c11c001401c82e500f35dc95",
+          "lastSyncedAt": "2026-12-30T16:33:25.117Z"
         }
       ]
     }
