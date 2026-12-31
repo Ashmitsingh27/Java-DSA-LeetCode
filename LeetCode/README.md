@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 4 | 2 | 1 | 1 |
+| 5 | 3 | 1 | 1 |
 
 ## Activity
 
@@ -17,35 +17,35 @@ Contains topicwise list of solved problems.
 | --- | ---: |
 | 2026-07-13 | 1 |
 | 2026-12-30 | 2 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 75% |
-| Binary Tree | 1 | 25% |
-| Depth-First Search | 1 | 25% |
-| Divide and Conquer | 1 | 25% |
-| Dynamic Programming | 1 | 25% |
-| Greedy | 1 | 25% |
-| Hash Table | 1 | 25% |
-| Sorting | 1 | 25% |
-| Stack | 1 | 25% |
-| Tree | 1 | 25% |
+| Array | 3 | 60% |
+| Binary Tree | 2 | 40% |
+| Depth-First Search | 2 | 40% |
+| Stack | 2 | 40% |
+| Tree | 2 | 40% |
+| Divide and Conquer | 1 | 20% |
+| Dynamic Programming | 1 | 20% |
+| Greedy | 1 | 20% |
+| Hash Table | 1 | 20% |
+| Sorting | 1 | 20% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
 | [Array](Topics/array/) | 3 |
-| [Binary Tree](Topics/binary-tree/) | 1 |
-| [Depth-First Search](Topics/depth-first-search/) | 1 |
+| [Binary Tree](Topics/binary-tree/) | 2 |
+| [Depth-First Search](Topics/depth-first-search/) | 2 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
-| [Stack](Topics/stack/) | 1 |
-| [Tree](Topics/tree/) | 1 |
+| [Stack](Topics/stack/) | 2 |
+| [Tree](Topics/tree/) | 2 |
 <!---LeetHub Summary End-->
