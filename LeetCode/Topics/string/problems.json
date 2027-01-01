@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "string",
+    "name": "String",
+    "tagId": "10"
+  },
+  "updatedAt": "2027-01-01T15:52:49.458Z",
+  "problems": [
+    {
+      "frontendId": "242",
+      "title": "Valid Anagram",
+      "slug": "valid-anagram",
+      "problemName": "0242-valid-anagram",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/valid-anagram/",
+      "folderPath": "LeetCode/0242-valid-anagram/",
+      "readmePath": "LeetCode/0242-valid-anagram/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0242-valid-anagram.java",
+          "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.java",
+          "sha": "74beeb11cd8be8fa3b02930f1e10408ef496f0f5",
+          "lastSyncedAt": "2027-01-01T15:52:49.458Z"
+        }
+      ]
+    }
+  ]
+}
