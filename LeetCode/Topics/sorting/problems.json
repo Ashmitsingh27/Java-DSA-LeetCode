@@ -5,7 +5,7 @@
     "name": "Sorting",
     "tagId": "61049"
   },
-  "updatedAt": "2027-01-01T15:52:49.458Z",
+  "updatedAt": "2027-01-01T15:59:05.996Z",
   "problems": [
     {
       "frontendId": "217",
@@ -43,7 +43,7 @@
           "filename": "0242-valid-anagram.java",
           "path": "LeetCode/0242-valid-anagram/0242-valid-anagram.java",
           "sha": "74beeb11cd8be8fa3b02930f1e10408ef496f0f5",
-          "lastSyncedAt": "2027-01-01T15:52:49.458Z"
+          "lastSyncedAt": "2027-01-01T15:59:05.996Z"
         }
       ]
     }
