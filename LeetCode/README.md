@@ -5,34 +5,35 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 5 | 3 | 1 | 1 |
+| 6 | 4 | 1 | 1 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 2 days | 2 days | 3 |
+| 3 days | 3 days | 4 |
 
 | Date | Problems |
 | --- | ---: |
 | 2026-07-13 | 1 |
 | 2026-12-30 | 2 |
 | 2026-12-31 | 2 |
+| 2027-01-01 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 60% |
-| Binary Tree | 2 | 40% |
-| Depth-First Search | 2 | 40% |
-| Stack | 2 | 40% |
-| Tree | 2 | 40% |
-| Divide and Conquer | 1 | 20% |
-| Dynamic Programming | 1 | 20% |
-| Greedy | 1 | 20% |
-| Hash Table | 1 | 20% |
-| Sorting | 1 | 20% |
+| Array | 3 | 50% |
+| Binary Tree | 2 | 33% |
+| Depth-First Search | 2 | 33% |
+| Hash Table | 2 | 33% |
+| Sorting | 2 | 33% |
+| Stack | 2 | 33% |
+| Tree | 2 | 33% |
+| Divide and Conquer | 1 | 17% |
+| Dynamic Programming | 1 | 17% |
+| Greedy | 1 | 17% |
 
 ## Topics
 
@@ -44,8 +45,9 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
-| [Hash Table](Topics/hash-table/) | 1 |
-| [Sorting](Topics/sorting/) | 1 |
+| [Hash Table](Topics/hash-table/) | 2 |
+| [Sorting](Topics/sorting/) | 2 |
 | [Stack](Topics/stack/) | 2 |
+| [String](Topics/string/) | 1 |
 | [Tree](Topics/tree/) | 2 |
 <!---LeetHub Summary End-->
