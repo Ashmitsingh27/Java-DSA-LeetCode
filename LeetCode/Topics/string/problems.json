@@ -5,8 +5,28 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2027-01-01T15:59:05.996Z",
+  "updatedAt": "2027-01-02T17:32:37.252Z",
   "problems": [
+    {
+      "frontendId": "49",
+      "title": "Group Anagrams",
+      "slug": "group-anagrams",
+      "problemName": "0049-group-anagrams",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/group-anagrams/",
+      "folderPath": "LeetCode/0049-group-anagrams/",
+      "readmePath": "LeetCode/0049-group-anagrams/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0049-group-anagrams.java",
+          "path": "LeetCode/0049-group-anagrams/0049-group-anagrams.java",
+          "sha": "5a4bec40a02352853f529bbfbdaea5596ecfb277",
+          "lastSyncedAt": "2027-01-02T17:32:37.252Z"
+        }
+      ]
+    },
     {
       "frontendId": "242",
       "title": "Valid Anagram",
